@@ -1,0 +1,53 @@
+.psydox-hub-wrap .psydox-status-pill {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.psydox-hub-wrap .psydox-status-active {
+	background: #eaf8ef;
+	color: #1f7a3e;
+}
+
+.psydox-hub-wrap .psydox-status-inactive {
+	background: #f3f4f6;
+	color: #374151;
+}
+
+.psydox-hub-wrap .psydox-status-update {
+	background: #fff7e6;
+	color: #8b5e00;
+}
+
+.psydox-hub-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+	gap: 12px;
+	margin-top: 12px;
+}
+
+.psydox-hub-card {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	padding: 16px;
+}
+
+.psydox-hub-wrap .psydox-hub-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+
+.psydox-hub-wrap .psydox-hub-action-button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 96px;
+	min-height: 30px;
+	padding: 0 10px;
+	box-sizing: border-box;
+	line-height: 1.2;
+	margin: 0;
+}

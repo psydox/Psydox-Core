@@ -1,0 +1,19 @@
+{
+    "name": "psydox/psydox-wp-hub",
+    "description": "Centralized plugin management hub for approved Psydox WordPress plugins.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Psydox"
+        }
+    ],
+    "require": {
+        "php": ">=8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Psydox\\WPHub\\": "includes/"
+        }
+    }
+}
